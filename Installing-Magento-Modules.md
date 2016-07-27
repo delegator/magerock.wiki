@@ -48,3 +48,9 @@ Because separation. Magento modules installed by composer...
 # Installing custom modules
 
 Same as the above "paid modules" instructions. Custom modules such as bespoke extensions, themes, etc. should be placed under the `packages/` directory (instead of the `third-party-extensions/` directory.
+
+# See also
+
+- [Make A Module Installable With Composer][make-module-installable], from the Magento Composer Installer documentation
+
+[make-module-installable]: https://github.com/Cotya/magento-composer-installer/blob/3.0/doc/MakeAModuleInstallableWithComposer.md

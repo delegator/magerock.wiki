@@ -11,12 +11,14 @@
   If you have any dependencies that are resolved to download from plain HTTP sources, recent versions of Composer will forbid you from downloading those dependencies and/or just give up altogether. The best thing to do here is to ensure that all your repository URLs in `composer.json` file are HTTPS URLs.
 
   ```json
-"repositories": [
   {
-    "type": "composer",
-    "url": "https://packages.firegento.com"
-  },
-]
+      "repositories": [
+          {
+              "type": "composer",
+              "url": "https://packages.delegator.com"
+          }
+      ]
+  }
   ```
 
 # FAQ

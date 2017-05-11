@@ -16,6 +16,7 @@ Looking for `modman`? Magerock projects use `composer` to accomplish module syml
  - **Q:** How do you even install extensions on this thing?
 
   **A:** Please visit [our detailed module workflow rationale and walkthrough page][module-workflow]. It explains how to:
+
     - Install Magento Connect extensions using composer
     - Install paid extensions from third-party vendors
 
